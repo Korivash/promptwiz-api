@@ -1,0 +1,26 @@
+[tool.poetry]
+name = "promptwiz_api"
+version = "0.1.0"
+description = "API for generating and optimizing prompts for LLMs."
+authors = ["Your Name <your.email@example.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.9"
+fastapi = "^0.100.0"
+uvicorn = "^0.23.0"
+SQLAlchemy = "^2.0"
+psycopg2-binary = "^2.9"
+langchain = "^0.0.247"
+bcrypt = "^4.0.0"
+pydantic = "^2.0"
+python-jose = {extras = ["cryptography"], version = "^3.3.0"}
+passlib = {extras = ["bcrypt"], version = "^1.7.4"}
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.0"
+httpx = "^0.24.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
