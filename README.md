@@ -1,5 +1,7 @@
 # PromptWiz API
 
+> **Status: early prototype.** This repo is an experimental scaffold (it mixes Node.js and Python entry points and has not been tested end to end). It is not maintained or production-ready; treat it as a starting point. Issues and pull requests are welcome.
+
 ## Description
 
 API for generating and optimizing prompts for Large Language Models (LLMs).
